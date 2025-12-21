@@ -1,9 +1,8 @@
 # Laravel Version
 
-[![Build Status](https://travis-ci.org/mnabialek/laravel-version.svg?branch=master)](https://travis-ci.org/mnabialek/laravel-version)
-[![Coverage Status](https://coveralls.io/repos/github/mnabialek/laravel-version/badge.svg)](https://coveralls.io/github/mnabialek/laravel-version)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/mnabialek/laravel-version/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/mnabialek/laravel-version/)
 [![Packagist](https://img.shields.io/packagist/dt/mnabialek/laravel-version.svg)](https://packagist.org/packages/mnabialek/laravel-version)
+[![Tests](https://github.com/mnabialek/laravel-version/workflows/Tests/badge.svg)](https://github.com/mnabialek/laravel-version/actions)
+[![codecov](https://codecov.io/gh/mnabialek/laravel-version/branch/master/graph/badge.svg)](https://codecov.io/gh/mnabialek/laravel-version)
 
 This package let you verify whether current application is `Laravel` or `Lumen`, get application version and verify whether application is minimum at given version string.
 
