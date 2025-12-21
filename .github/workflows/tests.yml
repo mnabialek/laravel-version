@@ -1,6 +1,6 @@
 name: Tests
 
-# Using Composer 2.2 to avoid security audit blocking (feature added in 2.4+)
+# --no-audit disables security audit blocking for older Laravel versions with known advisories
 # --with-all-dependencies allows downgrading dependencies as needed
 
 on:
@@ -108,7 +108,6 @@ jobs:
         with:
           php-version: ${{ matrix.php }}
           coverage: none
-          tools: composer:2.2
 
       - name: Get Composer cache directory
         id: composer-cache
@@ -126,13 +125,13 @@ jobs:
 
       - name: Remove PHPUnit and PHPStan from composer.json
         run: |
-          composer remove phpunit/phpunit --dev --no-update --no-interaction
-          composer remove phpstan/phpstan --dev --no-update --no-interaction
+          composer remove phpunit/phpunit --dev --no-update --no-interaction --no-audit
+          composer remove phpstan/phpstan --dev --no-update --no-interaction --no-audit
 
       - name: Install dependencies
         run: |
-          composer require "laravel/framework:${{ matrix.laravel }}" "phpunit/phpunit:*" --dev --no-interaction --no-update
-          composer update --prefer-stable --prefer-dist --no-interaction --with-all-dependencies
+          composer require "laravel/framework:${{ matrix.laravel }}" "phpunit/phpunit:*" --dev --no-interaction --no-update --no-audit
+          composer update --prefer-stable --prefer-dist --no-interaction --with-all-dependencies --no-audit
 
       - name: Execute tests
         run: vendor/bin/phpunit
