@@ -131,7 +131,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          composer require "laravel/framework:${{ matrix.laravel }}" --dev --no-interaction --no-update
+          composer require "laravel/framework:${{ matrix.laravel }}" "phpunit/phpunit:*" --dev --no-interaction --no-update
           composer update --prefer-stable --prefer-dist --no-interaction --with-all-dependencies
 
       - name: Execute tests
