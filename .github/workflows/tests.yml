@@ -84,6 +84,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - laravel: 12.*
+            php: '8.5'
           - laravel: 11.*
             php: '8.4'
           - laravel: 10.*
