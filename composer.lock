@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1ee84351556db93f063ea14ddc3c1012",
+    "content-hash": "ca165c7761a550d15885628f9693366b",
     "packages": [
         {
             "name": "illuminate/collections",

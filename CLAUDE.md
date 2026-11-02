@@ -9,7 +9,7 @@ Laravel Version is a lightweight PHP library for detecting Laravel/Lumen framewo
 - Get the current framework version
 - Compare against minimum version requirements
 
-The library supports Laravel/Lumen versions 5.8 through 11.x across PHP 7.2-8.5.
+The library supports Laravel/Lumen versions 5.8 through 13.x across PHP 7.2-8.5.
 
 ## Architecture
 
@@ -29,9 +29,9 @@ The codebase has a simple, single-purpose architecture:
 
 ### Multi-Version Support Strategy
 
-This package maintains compatibility across many Laravel/PHP versions simultaneously. The CI matrix tests every combination of Laravel 5.8-11.x with compatible PHP versions. Dependencies are dynamically managed:
+This package maintains compatibility across many Laravel/PHP versions simultaneously. The CI matrix tests every combination of Laravel 5.8-13.x with compatible PHP versions. Dependencies are dynamically managed:
 
-- `composer.json` uses broad version constraints (`illuminate/container: 5.*|6.*|7.*|8.*|9.*|10.*|11.*`)
+- `composer.json` uses broad version constraints (`illuminate/container: 5.*|6.*|7.*|8.*|9.*|10.*|11.*|12.*|13.*`)
 - CI removes PHPUnit/PHPStan from requirements and lets Testbench manage them
 - Testbench version is mapped to Laravel version in the CI workflow
 
